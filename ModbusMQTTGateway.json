@@ -164,7 +164,7 @@
                 "GENERAL": "",
                 "ADVANCED": "",
                 "DEVICE_NAME": "Device_Name_1",
-                "FIRMWAREVERSION": "1.0.1",
+                "FIRMWAREVERSION": "1.0.2",
                 "TIMEZONE": "27",
                 "DST": "0",
                 "LATITUDE": "0",
@@ -6375,7 +6375,7 @@
             "id": "tibbit_18",
             "settings": {
                 "ID": "mwitqg9am565ruypbnk",
-                "SOCKET": "12",
+                "SOCKET": "10",
                 "TIBBIT": "18",
                 "PLATFORM": ""
             }
